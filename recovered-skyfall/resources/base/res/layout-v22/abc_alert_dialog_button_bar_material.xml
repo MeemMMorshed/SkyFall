@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" 
+    style="?attr/buttonBarStyle"
+    android:fillViewport="true"
+    android:id="@+id/buttonPanel"
+    android:layout_height="wrap_content"
+    android:layout_width="match_parent"
+    android:scrollIndicators="top|bottom">
+    <androidx.appcompat.widget.ButtonBarLayout 
+        android:gravity="bottom"
+        android:layoutDirection="locale"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+        android:paddingBottom="4dp"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp"
+        android:paddingTop="4dp">
+        <Button 
+            style="?attr/buttonBarNeutralButtonStyle"
+            android:id="@android:id/button3"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content" />
+        <android.widget.Space 
+            android:id="@+id/spacer"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:visibility="invisible" />
+        <Button 
+            style="?attr/buttonBarNegativeButtonStyle"
+            android:id="@android:id/button2"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content" />
+        <Button 
+            style="?attr/buttonBarPositiveButtonStyle"
+            android:id="@android:id/button1"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content" />
+    </androidx.appcompat.widget.ButtonBarLayout>
+</ScrollView>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" 
+    android:id="@+id/search_bar"
+    android:layout_height="match_parent"
+    android:layout_width="match_parent"
+    android:orientation="horizontal">
+    <TextView 
+        android:drawablePadding="0dip"
+        android:gravity="center_vertical"
+        android:id="@+id/search_badge"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="2dip"
+        android:layout_width="wrap_content"
+        android:textAppearance="?android:attr/textAppearanceMedium"
+        android:textColor="?android:attr/textColorPrimary"
+        android:visibility="gone" />
+    <ImageView 
+        style="?attr/actionButtonStyle"
+        android:contentDescription="@string/abc_searchview_description_search"
+        android:focusable="true"
+        android:id="@+id/search_button"
+        android:layout_gravity="center_vertical"
+        android:layout_height="match_parent"
+        android:layout_width="wrap_content" />
+    <LinearLayout 
+        android:id="@+id/search_edit_frame"
+        android:layoutDirection="locale"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="8dip"
+        android:layout_marginRight="8dip"
+        android:layout_weight="1"
+        android:layout_width="wrap_content"
+        android:orientation="horizontal">
+        <ImageView 
+            style="@style/RtlOverlay.Widget.AppCompat.SearchView.MagIcon"
+            android:id="@+id/search_mag_icon"
+            android:layout_gravity="center_vertical"
+            android:layout_height="wrap_content"
+            android:layout_width="@dimen/abc_dropdownitem_icon_width"
+            android:scaleType="centerInside"
+            android:visibility="gone" />
+        <LinearLayout 
+            android:id="@+id/search_plate"
+            android:layout_gravity="center_vertical"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_width="wrap_content"
+            android:orientation="horizontal">
+            <view 
+                class="androidx.appcompat.widget.SearchView.SearchAutoComplete"
+                android:background="@null"
+                android:dropDownAnchor="@id/search_edit_frame"
+                android:dropDownHeight="wrap_content"
+                android:dropDownHorizontalOffset="0dip"
+                android:dropDownVerticalOffset="0dip"
+                android:ellipsize="end"
+                android:id="@+id/search_src_text"
+                android:imeOptions="actionSearch"
+                android:inputType="text|textAutoComplete|textNoSuggestions"
+                android:layout_gravity="center_vertical"
+                android:layout_height="36dip"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:paddingLeft="@dimen/abc_dropdownitem_text_padding_left"
+                android:paddingRight="@dimen/abc_dropdownitem_text_padding_right"
+                android:singleLine="true" />
+            <ImageView 
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/abc_searchview_description_clear"
+                android:focusable="true"
+                android:id="@+id/search_close_btn"
+                android:layout_gravity="center_vertical"
+                android:layout_height="match_parent"
+                android:layout_width="wrap_content"
+                android:paddingLeft="8dip"
+                android:paddingRight="8dip" />
+        </LinearLayout>
+        <LinearLayout 
+            android:id="@+id/submit_area"
+            android:layout_height="match_parent"
+            android:layout_width="wrap_content"
+            android:orientation="horizontal">
+            <ImageView 
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/abc_searchview_description_submit"
+                android:focusable="true"
+                android:id="@+id/search_go_btn"
+                android:layout_gravity="center_vertical"
+                android:layout_height="match_parent"
+                android:layout_width="wrap_content"
+                android:paddingLeft="16dip"
+                android:paddingRight="16dip"
+                android:visibility="gone" />
+            <ImageView 
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/abc_searchview_description_voice"
+                android:focusable="true"
+                android:id="@+id/search_voice_btn"
+                android:layout_gravity="center_vertical"
+                android:layout_height="match_parent"
+                android:layout_width="wrap_content"
+                android:paddingLeft="16dip"
+                android:paddingRight="16dip"
+                android:visibility="gone" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

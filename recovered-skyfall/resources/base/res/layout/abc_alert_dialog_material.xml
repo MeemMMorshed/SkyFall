@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.AlertDialogLayout xmlns:android="http://schemas.android.com/apk/res/android" 
+    android:gravity="start|left|top"
+    android:id="@+id/parentPanel"
+    android:layout_height="wrap_content"
+    android:layout_width="match_parent"
+    android:orientation="vertical">
+    <include 
+        layout="@layout/abc_alert_dialog_title_material" />
+    <FrameLayout 
+        android:id="@+id/contentPanel"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:minHeight="48dp">
+        <View 
+            android:background="?attr/colorControlHighlight"
+            android:id="@+id/scrollIndicatorUp"
+            android:layout_gravity="top"
+            android:layout_height="1dp"
+            android:layout_width="match_parent"
+            android:visibility="gone" />
+        <androidx.core.widget.NestedScrollView 
+            android:clipToPadding="false"
+            android:id="@+id/scrollView"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent">
+            <LinearLayout 
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:orientation="vertical">
+                <android.widget.Space 
+                    android:id="@+id/textSpacerNoTitle"
+                    android:layout_height="@dimen/abc_dialog_padding_top_material"
+                    android:layout_width="match_parent"
+                    android:visibility="gone" />
+                <TextView 
+                    style="@style/TextAppearance.AppCompat.Subhead"
+                    android:id="@android:id/message"
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent"
+                    android:paddingLeft="?attr/dialogPreferredPadding"
+                    android:paddingRight="?attr/dialogPreferredPadding" />
+                <android.widget.Space 
+                    android:id="@+id/textSpacerNoButtons"
+                    android:layout_height="@dimen/abc_dialog_padding_top_material"
+                    android:layout_width="match_parent"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <View 
+            android:background="?attr/colorControlHighlight"
+            android:id="@+id/scrollIndicatorDown"
+            android:layout_gravity="bottom"
+            android:layout_height="1dp"
+            android:layout_width="match_parent"
+            android:visibility="gone" />
+    </FrameLayout>
+    <FrameLayout 
+        android:id="@+id/customPanel"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:minHeight="48dp">
+        <FrameLayout 
+            android:id="@+id/custom"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent" />
+    </FrameLayout>
+    <include 
+        layout="@layout/abc_alert_dialog_button_bar_material"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent" />
+</androidx.appcompat.widget.AlertDialogLayout>

@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.V7.Widget.AppCompat.Toolbar" parent="@android:style/Widget">
+        <item name="attr/titleTextAppearance">@style/TextAppearance.Widget.AppCompat.Toolbar.Title</item>
+        <item name="attr/subtitleTextAppearance">@style/TextAppearance.Widget.AppCompat.Toolbar.Subtitle</item>
+        <item name="android:attr/minHeight">@attr/actionBarSize</item>
+        <item name="attr/titleMargin">4dp</item>
+        <item name="attr/maxButtonHeight">@dimen/abc_action_bar_default_height_material</item>
+        <item name="attr/buttonGravity">30</item>
+        <item name="attr/collapseIcon">@attr/homeAsUpIndicator</item>
+        <item name="attr/collapseContentDescription">@string/abc_toolbar_collapse_description</item>
+        <item name="attr/contentInsetStart">16dp</item>
+        <item name="attr/contentInsetStartWithNavigation">@dimen/abc_action_bar_content_inset_with_nav</item>
+        <item name="android:attr/paddingLeft">@dimen/abc_action_bar_default_padding_start_material</item>
+        <item name="android:attr/paddingRight">@dimen/abc_action_bar_default_padding_end_material</item>
+        <item name="android:attr/paddingStart">@dimen/abc_action_bar_default_padding_start_material</item>
+        <item name="android:attr/paddingEnd">@dimen/abc_action_bar_default_padding_end_material</item>
+    </style>
+    <style name="Base.Widget.AppCompat.ActionMode">
+        <item name="attr/background">@attr/actionModeBackground</item>
+        <item name="attr/backgroundSplit">@attr/actionModeSplitBackground</item>
+        <item name="attr/height">@attr/actionBarSize</item>
+        <item name="attr/titleTextStyle">@style/TextAppearance.AppCompat.Widget.ActionMode.Title</item>
+        <item name="attr/subtitleTextStyle">@style/TextAppearance.AppCompat.Widget.ActionMode.Subtitle</item>
+        <item name="attr/closeItemLayout">@layout/abc_action_mode_close_item_material</item>
+        <item name="android:attr/minHeight">@attr/actionBarSize</item>
+        <item name="attr/titleMargin">4dp</item>
+        <item name="attr/maxButtonHeight">@dimen/abc_action_bar_default_height_material</item>
+        <item name="attr/buttonGravity">30</item>
+        <item name="attr/contentInsetStart">16dp</item>
+        <item name="attr/contentInsetStartWithNavigation">@dimen/abc_action_bar_content_inset_with_nav</item>
+        <item name="android:attr/paddingLeft">@dimen/abc_action_bar_default_padding_start_material</item>
+        <item name="android:attr/paddingRight">@dimen/abc_action_bar_default_padding_end_material</item>
+        <item name="android:attr/paddingStart">@dimen/abc_action_bar_default_padding_start_material</item>
+        <item name="android:attr/paddingEnd">@dimen/abc_action_bar_default_padding_end_material</item>
+    </style>
+    <style name="Platform.AppCompat" parent="@android:style/Theme.Holo">
+        <item name="android:attr/windowNoTitle">true</item>
+        <item name="android:attr/colorForeground">@color/foreground_material_dark</item>
+        <item name="android:attr/colorForegroundInverse">@color/foreground_material_light</item>
+        <item name="android:attr/colorBackground">@color/background_material_dark</item>
+        <item name="android:attr/disabledAlpha">@dimen/abc_disabled_alpha_material_dark</item>
+        <item name="android:attr/backgroundDimAmount">0.6</item>
+        <item name="android:attr/windowBackground">@color/background_material_dark</item>
+        <item name="android:attr/textColorPrimary">@color/abc_primary_text_material_dark</item>
+        <item name="android:attr/textColorPrimaryInverse">@color/abc_primary_text_material_light</item>
+        <item name="android:attr/textColorPrimaryDisableOnly">@color/abc_primary_text_disable_only_material_dark</item>
+        <item name="android:attr/textColorSecondary">@color/abc_secondary_text_material_dark</item>
+        <item name="android:attr/textColorSecondaryInverse">@color/abc_secondary_text_material_light</item>
+        <item name="android:attr/textColorTertiary">@color/abc_secondary_text_material_dark</item>
+        <item name="android:attr/textColorTertiaryInverse">@color/abc_secondary_text_material_light</item>
+        <item name="android:attr/textColorHint">@color/abc_hint_foreground_material_dark</item>
+        <item name="android:attr/textColorHintInverse">@color/abc_hint_foreground_material_light</item>
+        <item name="android:attr/textColorHighlight">@color/highlighted_text_material_dark</item>
+        <item name="android:attr/textColorLink">@attr/colorAccent</item>
+        <item name="android:attr/textAppearance">@style/TextAppearance.AppCompat</item>
+        <item name="android:attr/textAppearanceInverse">@style/TextAppearance.AppCompat.Inverse</item>
+        <item name="android:attr/textAppearanceLarge">@style/TextAppearance.AppCompat.Large</item>
+        <item name="android:attr/textAppearanceLargeInverse">@style/TextAppearance.AppCompat.Large.Inverse</item>
+        <item name="android:attr/textAppearanceMedium">@style/TextAppearance.AppCompat.Medium</item>
+        <item name="android:attr/textAppearanceMediumInverse">@style/TextAppearance.AppCompat.Medium.Inverse</item>
+        <item name="android:attr/textAppearanceSmall">@style/TextAppearance.AppCompat.Small</item>
+        <item name="android:attr/textAppearanceSmallInverse">@style/TextAppearance.AppCompat.Small.Inverse</item>
+        <item name="android:attr/listChoiceIndicatorSingle">@drawable/abc_btn_radio_material</item>
+        <item name="attr/listChoiceIndicatorSingleAnimated">@drawable/abc_btn_radio_material_anim</item>
+        <item name="android:attr/listChoiceIndicatorMultiple">@drawable/abc_btn_check_material</item>
+        <item name="attr/listChoiceIndicatorMultipleAnimated">@drawable/abc_btn_check_material_anim</item>
+        <item name="android:attr/listPreferredItemHeight">@dimen/abc_list_item_height_material</item>
+        <item name="android:attr/colorBackgroundCacheHint">@color/abc_background_cache_hint_selector_material_dark</item>
+        <item name="android:attr/textSelectHandle">@drawable/abc_text_select_handle_middle_mtrl</item>
+        <item name="android:attr/textSelectHandleLeft">@drawable/abc_text_select_handle_left_mtrl</item>
+        <item name="android:attr/textSelectHandleRight">@drawable/abc_text_select_handle_right_mtrl</item>
+        <item name="android:attr/windowActionBar">false</item>
+        <item name="android:attr/buttonBarStyle">@attr/buttonBarStyle</item>
+        <item name="android:attr/buttonBarButtonStyle">@attr/buttonBarButtonStyle</item>
+        <item name="android:attr/borderlessButtonStyle">@attr/borderlessButtonStyle</item>
+        <item name="android:attr/textColorHighlightInverse">@color/highlighted_text_material_light</item>
+        <item name="android:attr/textColorLinkInverse">@attr/colorAccent</item>
+        <item name="android:attr/textColorAlertDialogListItem">@color/abc_primary_text_material_dark</item>
+        <item name="android:attr/actionModeCutDrawable">@attr/actionModeCutDrawable</item>
+        <item name="android:attr/actionModeCopyDrawable">@attr/actionModeCopyDrawable</item>
+        <item name="android:attr/actionModePasteDrawable">@attr/actionModePasteDrawable</item>
+        <item name="android:attr/textAppearanceListItem">@style/TextAppearance.AppCompat.Subhead</item>
+        <item name="android:attr/textAppearanceListItemSmall">@style/TextAppearance.AppCompat.Subhead</item>
+        <item name="android:attr/listPreferredItemHeightSmall">@dimen/abc_list_item_height_small_material</item>
+        <item name="android:attr/listPreferredItemHeightLarge">@dimen/abc_list_item_height_large_material</item>
+        <item name="android:attr/listPreferredItemPaddingLeft">@dimen/abc_list_item_padding_horizontal_material</item>
+        <item name="android:attr/listPreferredItemPaddingRight">@dimen/abc_list_item_padding_horizontal_material</item>
+        <item name="android:attr/actionModeSelectAllDrawable">@attr/actionModeSelectAllDrawable</item>
+        <item name="android:attr/listPreferredItemPaddingStart">@dimen/abc_list_item_padding_horizontal_material</item>
+        <item name="android:attr/listPreferredItemPaddingEnd">@dimen/abc_list_item_padding_horizontal_material</item>
+    </style>
+    <style name="Platform.AppCompat.Light" parent="@android:style/Theme.Holo.Light">
+        <item name="android:attr/windowNoTitle">true</item>
+        <item name="android:attr/colorForeground">@color/foreground_material_light</item>
+        <item name="android:attr/colorForegroundInverse">@color/foreground_material_dark</item>
+        <item name="android:attr/colorBackground">@color/background_material_light</item>
+        <item name="android:attr/disabledAlpha">@dimen/abc_disabled_alpha_material_light</item>
+        <item name="android:attr/backgroundDimAmount">0.6</item>
+        <item name="android:attr/windowBackground">@color/background_material_light</item>
+        <item name="android:attr/textColorPrimary">@color/abc_primary_text_material_light</item>
+        <item name="android:attr/textColorPrimaryInverse">@color/abc_primary_text_material_dark</item>
+        <item name="android:attr/textColorSecondary">@color/abc_secondary_text_material_light</item>
+        <item name="android:attr/textColorSecondaryInverse">@color/abc_secondary_text_material_dark</item>
+        <item name="android:attr/textColorTertiary">@color/abc_secondary_text_material_light</item>
+        <item name="android:attr/textColorTertiaryInverse">@color/abc_secondary_text_material_dark</item>
+        <item name="android:attr/textColorPrimaryDisableOnly">@color/abc_primary_text_disable_only_material_light</item>
+        <item name="android:attr/textColorHint">@color/abc_hint_foreground_material_light</item>
+        <item name="android:attr/textColorHintInverse">@color/abc_hint_foreground_material_dark</item>
+        <item name="android:attr/textColorHighlight">@color/highlighted_text_material_light</item>
+        <item name="android:attr/textColorLink">@attr/colorAccent</item>
+        <item name="android:attr/textAppearance">@style/TextAppearance.AppCompat</item>
+        <item name="android:attr/textAppearanceInverse">@style/TextAppearance.AppCompat.Inverse</item>
+        <item name="android:attr/textAppearanceLarge">@style/TextAppearance.AppCompat.Large</item>
+        <item name="android:attr/textAppearanceLargeInverse">@style/TextAppearance.AppCompat.Large.Inverse</item>
+        <item name="android:attr/textAppearanceMedium">@style/TextAppearance.AppCompat.Medium</item>
+        <item name="android:attr/textAppearanceMediumInverse">@style/TextAppearance.AppCompat.Medium.Inverse</item>
+        <item name="android:attr/textAppearanceSmall">@style/TextAppearance.AppCompat.Small</item>
+        <item name="android:attr/textAppearanceSmallInverse">@style/TextAppearance.AppCompat.Small.Inverse</item>
+        <item name="android:attr/listChoiceIndicatorSingle">@drawable/abc_btn_radio_material</item>
+        <item name="attr/listChoiceIndicatorSingleAnimated">@drawable/abc_btn_radio_material_anim</item>
+        <item name="android:attr/listChoiceIndicatorMultiple">@drawable/abc_btn_check_material</item>
+        <item name="attr/listChoiceIndicatorMultipleAnimated">@drawable/abc_btn_check_material_anim</item>
+        <item name="android:attr/listPreferredItemHeight">@dimen/abc_list_item_height_material</item>
+        <item name="android:attr/textColorPrimaryInverseDisableOnly">@color/abc_primary_text_disable_only_material_dark</item>
+        <item name="android:attr/colorBackgroundCacheHint">@color/abc_background_cache_hint_selector_material_light</item>
+        <item name="android:attr/textSelectHandle">@drawable/abc_text_select_handle_middle_mtrl</item>
+        <item name="android:attr/textSelectHandleLeft">@drawable/abc_text_select_handle_left_mtrl</item>
+        <item name="android:attr/textSelectHandleRight">@drawable/abc_text_select_handle_right_mtrl</item>
+        <item name="android:attr/windowActionBar">false</item>
+        <item name="android:attr/buttonBarStyle">@attr/buttonBarStyle</item>
+        <item name="android:attr/buttonBarButtonStyle">@attr/buttonBarButtonStyle</item>
+        <item name="android:attr/borderlessButtonStyle">@attr/borderlessButtonStyle</item>
+        <item name="android:attr/textColorHighlightInverse">@color/highlighted_text_material_dark</item>
+        <item name="android:attr/textColorLinkInverse">@attr/colorAccent</item>
+        <item name="android:attr/textColorAlertDialogListItem">@color/abc_primary_text_material_light</item>
+        <item name="android:attr/actionModeCutDrawable">@attr/actionModeCutDrawable</item>
+        <item name="android:attr/actionModeCopyDrawable">@attr/actionModeCopyDrawable</item>
+        <item name="android:attr/actionModePasteDrawable">@attr/actionModePasteDrawable</item>
+        <item name="android:attr/textAppearanceListItem">@style/TextAppearance.AppCompat.Subhead</item>
+        <item name="android:attr/textAppearanceListItemSmall">@style/TextAppearance.AppCompat.Subhead</item>
+        <item name="android:attr/listPreferredItemHeightSmall">@dimen/abc_list_item_height_small_material</item>
+        <item name="android:attr/listPreferredItemHeightLarge">@dimen/abc_list_item_height_large_material</item>
+        <item name="android:attr/listPreferredItemPaddingLeft">@dimen/abc_list_item_padding_horizontal_material</item>
+        <item name="android:attr/listPreferredItemPaddingRight">@dimen/abc_list_item_padding_horizontal_material</item>
+        <item name="android:attr/actionModeSelectAllDrawable">@attr/actionModeSelectAllDrawable</item>
+        <item name="android:attr/listPreferredItemPaddingStart">@dimen/abc_list_item_padding_horizontal_material</item>
+        <item name="android:attr/listPreferredItemPaddingEnd">@dimen/abc_list_item_padding_horizontal_material</item>
+    </style>
+    <style name="RtlOverlay.DialogWindowTitle.AppCompat" parent="@style/Base.DialogWindowTitle.AppCompat">
+        <item name="android:attr/textAlignment">5</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.ActionBar.TitleItem" parent="@android:style/Widget">
+        <item name="android:attr/layout_gravity">800013</item>
+        <item name="android:attr/paddingEnd">8dp</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.DialogTitle.Icon" parent="@android:style/Widget">
+        <item name="android:attr/layout_marginEnd">8dp</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.PopupMenuItem" parent="@android:style/Widget">
+        <item name="android:attr/paddingEnd">16dp</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.PopupMenuItem.InternalGroup" parent="@android:style/Widget">
+        <item name="android:attr/layout_marginStart">16dp</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.PopupMenuItem.Shortcut" parent="@android:style/Widget">
+        <item name="android:attr/layout_marginStart">16dp</item>
+        <item name="android:attr/textAlignment">6</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.PopupMenuItem.SubmenuArrow" parent="@android:style/Widget">
+        <item name="android:attr/layout_marginStart">8dp</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.PopupMenuItem.Text" parent="@android:style/Widget">
+        <item name="android:attr/layout_alignParentStart">true</item>
+        <item name="android:attr/textAlignment">5</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.PopupMenuItem.Title" parent="@android:style/Widget">
+        <item name="android:attr/layout_marginStart">16dp</item>
+        <item name="android:attr/textAlignment">5</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.Search.DropDown" parent="@android:style/Widget">
+        <item name="android:attr/paddingStart">@dimen/abc_dropdownitem_text_padding_left</item>
+        <item name="android:attr/paddingEnd">4dp</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.Search.DropDown.Icon1" parent="@android:style/Widget">
+        <item name="android:attr/layout_alignParentStart">true</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.Search.DropDown.Icon2" parent="@android:style/Widget">
+        <item name="android:attr/layout_toStartOf">@id/edit_query</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.Search.DropDown.Query" parent="@android:style/Widget">
+        <item name="android:attr/layout_alignParentEnd">true</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.Search.DropDown.Text" parent="@style/Base.Widget.AppCompat.DropDownItem.Spinner">
+        <item name="android:attr/layout_toStartOf">@android:id/icon2</item>
+        <item name="android:attr/layout_toEndOf">@android:id/icon1</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.SearchView.MagIcon" parent="@android:style/Widget">
+        <item name="android:attr/layout_marginStart">@dimen/abc_dropdownitem_text_padding_left</item>
+    </style>
+    <style name="RtlUnderlay.Widget.AppCompat.ActionButton" parent="@android:style/Widget">
+        <item name="android:attr/paddingStart">12dp</item>
+        <item name="android:attr/paddingEnd">12dp</item>
+    </style>
+    <style name="RtlUnderlay.Widget.AppCompat.ActionButton.Overflow" parent="@style/Base.Widget.AppCompat.ActionButton">
+        <item name="android:attr/paddingStart">@dimen/abc_action_bar_overflow_padding_start_material</item>
+        <item name="android:attr/paddingEnd">@dimen/abc_action_bar_overflow_padding_end_material</item>
+    </style>
+</resources>
